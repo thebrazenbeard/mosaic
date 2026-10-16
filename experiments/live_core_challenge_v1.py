@@ -223,6 +223,8 @@ def main() -> int:
     import argparse
     import subprocess
 
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(
         description="Exact-source development-only real neural Core challenge benchmark"
     )
