@@ -27,6 +27,8 @@ from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
 
+import utils.transport
+import utils.session
 class ProbeError(RuntimeError):
     """A hardware, router, or evidence-boundary precondition failed."""
 
