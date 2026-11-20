@@ -20,6 +20,8 @@ import time
 from typing import Callable
 
 
+import utils.transport
+import utils.session
 class NativeProbeError(RuntimeError):
     """Unsafe ABI, invalid subject, or failed native model operation."""
 
